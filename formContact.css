@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*///////////////////////////// FORMULARIO CONTÁCTANOS ///////////////////////*/ 
+
+
+.container-form-section { /* Contenedor Seccion del formulario */
+  width: 100%;
+  list-style: none;
+  justify-content: space-evenly;
+  /*position: fixed; /*posicion siempre fija, aunque se desplace la pagina*/
+  /*bottom: 0; /*Abajo: 0px*/
+}
+
+.container-form { /* Contenedor del Formulario */
+  width: 305px;
+  height: 440px;
+  background: linear-gradient(90deg, #b3dae1, transparent);
+  border-radius: 20px;
+  color:#ffffff;
+}
+
+.text-form-contact { /* Texto del formulario (Contáctanos)  */
+  font-family: "poppins", arial, sans-serif;
+  text-align: center;
+  padding: 10px 140px;
+  background: linear-gradient(179deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+}
+
+.text-form-contact span { /* Texto <span> del formulario contáctanos  */
+  font-size: 50px;
+  color: #020202;
+  text-align: center;
+  font-weight: bold;
+}
+.text-form-contact p {  /* Texto <p> del formulario contáctanos  */
+  margin: 10px 25px;
+  font-size: 20px;
+  color: #020202;
+}
+
+.container-form_logo { /* Contenedor de Formulario - Logo */
+  display: flex;
+  padding: 30px 17px;
+  align-items: center;
+  justify-content: center;
+  background: #87ceeb;
+  background-image: url('./Images/img-footer.jpg'); /* Imagen de fondo section */
+  background-repeat: no-repeat; /* No se repite el imagen de fondo */
+  background-size: cover; /* Se ajusta al tamaño del contenedor */
+}
+
+.content-form { /* Contenido del formulario */
+  height: 382px;
+  position: relative;
+  padding: 30px;
+  margin: 5% auto;
+}
+
+.input-form { /* inputs del formulario */
+  top: 15px;
+  position: absolute;
+  width: 250px;
+}
+
+.input-item { /* items de los inputs */
+  width: 90%;
+  padding: 10px;
+  margin: 5px;
+  border-right: 0;
+  border-left: 0;
+  border-top: 0;
+  border-bottom: 2px solid #464646;
+  outline: none;
+  background: transparent;
+  color: #080808;
+  font-weight: bold; /* Ancho de la fuente */
+}
+
+.input-item-message { /* input para el mensaje del formularios */
+  padding: 40px 22px;
+  margin: 25px 5px 0px;
+  border: 2px solid #464646;
+  background: transparent;
+  font-weight: bold;
+  text-align: center;
+}
+
+.conditions {  /* Terminos y condiciones */
+  color:#040404;
+  font-size: 14px;
+  bottom: 64px;
+  position: absolute;
+  font-weight: bolder
+}
+
+.checkbox { /* CheckBox de Terminos y condiciones */
+  margin: 30px 10px 30px 5px;
+}
+
+.btn-form { /* Boton <enviar> del formulario */
+  width: 75%;
+  padding: 10px 30px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  background: linear-gradient( to right,rgba(63, 81, 181, 0.7), rgba(0, 188, 212, 0.7));
+  border: 0px;
+  outline: none;
+  border-radius: 30px;
+  font-weight: bolder;
+}
+
+.container-logo-section { /* Contenedor logo principal del formulario */
+  background: linear-gradient(270deg, #b3dae1, transparent);
+  width: 210px;
+  height: 440px;
+  margin: 30px 25px;
+  border-radius: 20px;
+}
+
+.img-logo-section{ /* Imagen logo principal*/
+  width: 180px;
+  margin: 111px 0;
+  filter: drop-shadow(1px 0px 15px #020202);
+}
+
+
+/*///// Contenido Copyright ///////*/
+
+.container-copyright { /* contenedor Copyright footer */
+  height: 70px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding: 25px ;
+  background: #23A1B5;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: baseline; 
+}
+
+.content-copyright_1 { /* Copyright texto 1 */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 14px;
+}
+
+.content-copyright_2 { /* Copyright texto 2 */
+  font-size: 8px;
+  font-family: cursive;
+}

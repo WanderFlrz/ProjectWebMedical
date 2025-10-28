@@ -1,0 +1,703 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*//////// Config Hipervinculos ////////*/
+
+a { /* Color de texto blanco - eliminar decoracion de texto*/
+  text-decoration: none;
+  cursor: pointer;
+  color: #020202;
+  
+}
+a:hover { /* Cambia de color el texto con el cursor */
+  color: beige;
+}
+
+/* //////////////////////////////////////   CONTAINER BODY   ////////////////////////////////////////// */
+
+/* CONTAINER BODY 
+  body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+/* //////////////////////////////////////   CONTAINER HEADER   ////////////////////////////////////////// */
+
+.container-header {
+  list-style: none;
+  width: 100%;
+  height: 175px;
+  /*background:/*#46C0DF black*/
+  background: linear-gradient(300deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}
+
+.container-content-header{
+  height: 100%;
+  display: flex; /* Alinea y encaja horizontalmente los elementos del contenedor*/ 
+  column-gap: 140px; /* Espacio automatico entre el contenido del flex */
+  align-items: center; /* Pocisiona en el centro del contenedor los elementos */
+  flex-direction: row-reverse; /* Revierte la posicion de los elementos del contenedor */
+  justify-content: space-evenly; /* Espacio automatico entre los elementos del contenedor */
+  flex-wrap: wrap; /* Pocisiona en el centro del contenedor los elementos */
+}
+
+header .img-header-logo { /* Imagen logo principal */
+  display: flex;
+  width: 160px;
+  margin: 10px;
+  filter: drop-shadow(0px 6px 6px #020202); /* Sombrea una imagen */
+}
+
+header .img-header-star { /* Imagen logo Secundario */
+  display: flex;
+  width: 160px;
+  margin: 10px;
+  filter: drop-shadow(0px 0px 8px #020202); /* Sombrea una imagen */
+}
+
+.text-header{ /* Titulo Header */
+  color: white;
+  font-size: 50px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  text-shadow: 3px 1px 1px #020020; /* Sombrea un texto */
+}
+
+
+/* //////////////////////////////////////   CONTAINER NAV   ////////////////////////////////////////// */
+
+.container-nav {
+  /*background: #11A6DE;*/
+  width: 100%;
+  padding: 1px;
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}
+
+nav .list-container-nav { /* Lista contenedor nav */
+  list-style: none;
+  font-size: 20px;
+  font-family: fantasy;
+  margin: 0px;
+  display: flex; /* Se ajusta al espacio del container */
+  justify-content: center; /* Ajusta el responsive del (display: flex) */
+}
+
+nav .list-content-nav{ /* contenido nav */
+  margin: 5px;
+  padding: 0px;
+  display: flex; /* Alinea y encaja horizontalmente la lista en el contenedor*/
+  column-gap: 100px; /* Espacio automatico entre el contenido del flex */
+}
+
+ul .list-nav {
+  cursor: pointer;
+  border: 4px solid transparent; /*El borde transparente permite que al sobrear con el cursor no se altere la margen*/
+}
+
+
+.list-nav::before,
+.list-nav::after{ /* Agrega el caracter antes y despues la clase */
+  content: " | ";
+}
+
+.list-nav:hover { /* Sombrea el entorno al colocar el cursor */
+  background: #31cef5;
+  border: 4px solid #31cef5;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.list-nav:active { /* Sombrea el entorno y cambia el color de letra al dar click */
+  background: #161515;
+  border: 4px solid #161515;
+  border-radius: 5px;
+}
+
+
+/* //////////////////////////////////////   CONTAINER MAIN   ////////////////////////////////////////// */
+
+.container-main {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+
+/* //////////////////////////////////////   CONTAINER SECTION   ////////////////////////////////////////// */
+
+
+/* /////////// Section Slider Automatic /////////// */
+
+#container-section-slider {
+  height: 400px; /* Largo del contenedor principal */
+  border-bottom: 2px solid #000000;
+  border-top: 2px solid #000000; 
+  display: flex; /* Pocisiona la imagen al contenedor */
+  overflow: hidden; /* Oculta lo que no este dentro en el contenedor */
+  box-shadow: 0px 1px 30px 20px rgb(4 6 15 / 91%) inset; /* Sombra por dentro de las imagenes */
+}
+
+.container-content-slider {
+  display: flex; /* Posiciona la imagen al contenedor */
+  object-fit: cover; /* Posiciona la imagen al contenedor */
+  opacity: .8;
+}
+
+.list-img-slider {
+  display: -webkit-box; /* Posiciona la imagen al contenedor */
+  width: 100%; /* Ancho dei imagen con el efecto */
+  object-fit: cover; /* Pocisiona la imagen respecto al contenedor padre*/
+  animation: slider 40s infinite alternate ease-in-out;
+}
+
+.container-content-slider img {
+  width: 100%; /* Ancho dei imagen */
+  display: flex; /* Posiciona la imagen al contenedor */
+}
+
+@keyframes slider {
+  0%  {margin-left: 0;}
+  20% {margin-left: 0;}
+
+  25% {margin-left: -100%;}
+  45% {margin-left: -100%;}
+
+  50% {margin-left: -200%;}
+  70% {margin-left: -200%;}
+
+  75%  {margin-left: -300%;}
+  100% {margin-left: -300%;}
+}
+
+.container-icons-slider {
+  color: #020202;
+  display: flex; /* Posiciona los elemento al espacio del contenedor */ 
+  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  column-gap: 50px; 
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}
+
+.icons-slider { /* Iconos de navegación del slider */
+  display: flex; /* Posiciona los elemento al espacio del contenedor */ 
+  height: 8px;
+  width: 25px;
+  background: black ;
+  opacity: .8; /* Nivel de opacidad 0 - 1 */ 
+  border-radius: 0;
+}
+
+.icons-slider:hover {  /* Cambia de color con el cursor */
+  opacity: .9;         /* Opacidad de 0 - 1 */
+  background: #ffffff;
+}
+
+ .icons-slider:active{ /* Color blanco al activar */
+  background: white;
+}
+
+
+/* /////////// Section Slider Manual /////////// */
+
+/*#container-section-slider {
+  border: 5px solid black;
+  height: 400px; /* Se recorta el contenedor a 200px para que sea de referencia el primer contenedor */
+/* overflow: hidden; /* Oculta los items que no esten dentro del contenedor */
+/*  position: relative; 
+} */
+
+/*.container-content-slider-1,
+.container-content-slider-2,
+.container-content-slider-3 {
+/*  border: 1px solid black;*/
+/*  height: 100%;
+    position: relative; /* Se posiciona respecto asi mismo */
+/*  box-shadow: 0px 1px 30px 20px rgb(4 6 15 / 91%) inset; }/* Sombra por dentro de las imagenes */
+
+/*.section-slider-1
+.section-slider-2
+.section-slider-3 { /* contenedor por debajo */
+/*  height: 100px; 
+}*/
+
+/*.arrows-slider{
+  height: 100%;
+  width: 100%;
+  position: absolute; /* Posiciona respecto al conteneder cercano .section-content-slider*/
+/*  top: 0; /* Ubicacion arriba */
+/*  display: flex; /* Ubicar los <i> en los costados */
+/*  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}*/
+
+/*i {
+  color: #020202
+}*/
+
+/*.container-points-slider {
+  color: #020202;
+  display: flex; /* Posiciona los elemento al espacio del contenedor */
+/*  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  column-gap: 50px; 
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}*/
+
+/*.point-slider {
+  display: flex; /* Posiciona los elemento al espacio del contenedor */
+/*  height: 15px;
+}*/
+
+
+/* ///////////// Section Corporate ////////////// */
+
+
+
+.container-section-corporate-1 {
+  width: 100%;
+  padding: 40px 50px;
+/*display: flex;*/
+/*justify-content: center;*/
+/*align-items: center;*/
+  height: 100%;
+  background: linear-gradient(359deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 150%, rgba(210,220,224,1) 100%);
+/*background-image: url('./images/Fondox600.jpg'); /* Imagen de fondo section */
+/*background-repeat: no-repeat; /* No se repite el imagen de fondo */
+/*background-size: cover; /* Se ajusta al tamaño del contenedor */
+}
+
+.container-section-corporate-2 {
+  width: 100%;
+  padding: 0px 50px;
+/*display: flex;*/
+/*justify-content: center;*/
+/*align-items: center;*/
+  height: 100%;
+  background: linear-gradient(179deg, #11A6DE 0, #11A6DE 100%, rgba(210,220,224,1) 150%, rgba(210,220,224,1) 100%);
+}
+
+.container-section-corporate-3 {
+  width: 100%;
+  padding: 50px;
+/*display: flex;*/
+/*justify-content: center;*/
+/*align-items: center;*/
+  height: 100%;
+  background: linear-gradient(179deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 150%, rgba(210,220,224,1) 100%);
+}
+
+.text-container-corporative-2,
+.text-container-corporative-1 { /*Texto del contenedor corporative*/
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.text-container-corporative-2 span,
+.text-container-corporative-1 span{ /*Estilo texto del contenedor corporative*/
+  font-size: 40px;
+  font-weight: bold;
+  text-shadow: 0px 1px 10px white;
+}
+
+/* Servicios contenedores */
+
+.container-content-section {
+  display: flex; /* Posiciona al contenedor */
+  column-gap: 10px;
+}
+
+.container-content-section .container-figure-1,
+.container-content-section .container-figure-2,
+.container-content-section .container-figure-3 { /* Contenedor dinamico (inf corporativa) */
+  position: relative; /* Se ajusta al contenedor */
+  height: 250px;
+  overflow: hidden; /* Recorta el contenido no muestra barras de posicion */
+  border-radius: 6px; 
+/*box-shadow: 0px 15px 25px #00000080; */
+  cursor: pointer;
+  display: flex;  /*Ajusta el contenido del contenedor */
+  justify-content: center;
+  width: 410px;
+}
+
+
+.container-content-section figure img  {
+  width: 100%;
+  height: 100%;
+  transition: all 500ms ease-out; /* tiempo del efecto en la imagen */
+}
+
+.container-content-section figure .text-service-section-1,
+.container-content-section figure .text-service-section-2,
+.container-content-section figure .text-service-section-3 { /* Ajusta el texto del contenido */
+  position: absolute; /* Pocisiona el texto completo dentro del contendor mas cercano*/
+  top: 0; /* Posiciona el texto en la parte superior del contendor cercano*/
+  width: 100%;
+  height: 100%;
+  background: rgba(11,103,123,0.3); /* Color y transparencia del efecto en imagen*/
+  transition: all 500ms ease-out; /* tiempo del efecto en aparecer el texto */
+  opacity: 0; /* total transparencia del texto despues del efecto transition - deshabilitar para mostrar el contenido */
+  visibility: hidden; /* visibilidad oculta - deshabilitar para mostrar el contenido */
+  text-align: center;
+}
+
+.container-content-section figure:hover > .text-service-section-1,
+.container-content-section figure:hover > .text-service-section-2,
+.container-content-section figure:hover > .text-service-section-3 { /* Al colocar el cursor en la imagen se muestra el texto */
+ opacity: 1; /* Poca transparencia en el texto despues del efecto*/
+ visibility: visible; /* visibilidad visible */
+}
+
+.container-content-section figure:hover > .text-service-section-1 .text-service-h1-1,
+.container-content-section figure:hover > .text-service-section-2 .text-service-h1-2,
+.container-content-section figure:hover > .text-service-section-3 .text-service-h1-3 { /* Ajusta el espacio dentro del contenedor */
+  margin-top: 40px; /* margen de la imagen para el efecto hover del contenido*/
+  margin-bottom: 20px; /* margen de la imagen para el efecto hover del contenido*/
+}
+
+.container-content-section figure:hover > .img-service-section-1,
+.container-content-section figure:hover > .img-service-section-2,
+.container-content-section figure:hover > .img-service-section-3 { /* Efecto hover para aumentar escabilidad de la img dentro del contenedor */
+  transform: scale(1.5); /* Escala la imagen al colocar el cursor */
+}
+
+.container-content-section figure .text-service-section-1 .text-service-h1-1,
+.container-content-section figure .text-service-section-2 .text-service-h1-2, 
+.container-content-section figure .text-service-section-3 .text-service-h1-3 { /* Ajusta el texto <h> del contenedor */
+  color: #ffff;
+  margin-bottom: 55px; /* margen del texto h1 para empujar el texto parrafo y dar movimiento */
+  transition: all 500ms ease-out; /* tiempo del efecto en aparecer el texto */
+  margin-top: 25px; /* margen del texto h1 para empujar parrafo y dar movimiento*/
+  font-size: 30px;
+  text-shadow: 2px 2px 10px black;
+}
+
+.container-content-section figure .text-service-section-1 .text-service-p-1,
+.container-content-section figure .text-service-section-2 .text-service-p-2,
+.container-content-section figure .text-service-section-3 .text-service-p-3 { /* Ajusta el texto <p> del contenedor */
+  color: #ffff;
+  font-size: 20px;
+  width: 100%;
+  line-height: 1.3; /* espacio interlineado entre el texto*/
+  max-width: 340px; /* Maximo ancho establecido 290px */
+  margin: auto; /* margen automatica para maximo ancho establecido */
+  text-align: center; /* alinea el texto p al contenedor */
+  text-shadow: 2px 2px 10px black;
+}
+
+.text-corporative,
+.text-vision,
+.text-mision{ /* texto dentro del contenedor */
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  position: absolute; /* Posiciona automaticamente el contenido en el contender */
+  padding: 46px;
+  font-size: 30px;
+  display: grid; /* Coloca el contenido en forma vertical en columna */
+  justify-items: center;
+  grid-row-gap: 20px; /* Espacio entre el contenido de la fila*/
+  font-weight: bold;
+  text-shadow: 2px 2px 10px black;
+}
+
+.icon-corporative,
+.icon-vision,
+.icon-mision { /* tamaño de la imagen dentro del contenedor */
+  width: 90px;
+  filter:invert();
+}
+
+
+/* //////////////////////////////////////   CONTAINER FOOTER   ////////////////////////////////////////// */
+
+.container-footer { /* contenedor footer */
+  width: 100%;
+  list-style: none;
+  justify-content: space-evenly;
+  /*position: fixed; /*posicion siempre fija, aunque se desplace la pagina*/
+  /*bottom: 0; /*Abajo: 0px*/
+}
+
+.content-footer { /* Contenerdor contenido footer */
+  display: flex;
+  /*column-gap: 10px;*/
+  align-items: center;
+  height: 570px;
+  background: linear-gradient(175deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 120%, rgba(210,220,224,1) 100%);
+}
+
+.container-form-footer { /* Contenedor secciones del Formulario */
+  width: 305px;
+  height: 440px;
+  background: linear-gradient(90deg, #b3dae1, transparent);
+  border-radius: 20px;
+  color:#ffffff;
+}
+
+
+/*/////////// texto Contáctanos footer ///////////*/
+
+/*.text-form-footer { /* Texto del formulario (Contáctanos)  */
+/*  font-family: "poppins", arial, sans-serif;
+  text-align: center;
+  padding: 10px 140px;
+  background: linear-gradient(179deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+}
+
+.text-footer span { /* Texto <span> del formulario contáctanos  */
+/*  font-size: 50px;
+  color: #020202;
+  text-align: center;
+  font-weight: bold;
+}
+.text-footer p { /* Texto <p> del formulario contáctanos  */
+/*  margin: 10px 25px;
+  font-size: 20px;
+  color: #020202;
+} */
+
+/*//////// Formulario Contáctanos  footer //////////*/
+
+/*.container-form_logo { /* Contenedor de Formulario - Logo */
+/*  display: flex;
+  padding: 30px 17px;
+  align-items: center;
+  justify-content: center;
+  background: #87ceeb;
+}
+
+.content-form { /* Contenido del Formulario */
+/*  height: 382px;
+  position: relative;
+  padding: 30px;
+  margin: 5% auto;
+}
+
+.input-form { /* inputs del formulario */
+/*  top: 15px;
+  position: absolute;
+  width: 250px;
+}
+
+.input-item { /* items de los inputs */
+/*  width: 90%;
+  padding: 10px;
+  margin: 5px;
+  border-right: 0;
+  border-left: 0;
+  border-top: 0;
+  border-bottom: 2px solid #464646;
+  outline: none;
+  background: transparent;
+  color: #080808;
+  font-weight: bold; /* Ancho de la fuente */
+/*}
+
+/*.input-item-message { /* input para el mensaje del formularioS */
+/*  padding: 40px 22px;
+  margin: 25px 5px 0px;
+  border: 2px solid #464646;
+  background: transparent;
+  font-weight: bold;
+  text-align: center;
+}
+
+.conditions { /* Terminos y condiciones */
+/*  color:#040404;
+  font-size: 14px;
+  bottom: 64px;
+  position: absolute;
+  font-weight: bolder
+}
+
+.checkbox { /* CheckBox de Terminos y condiciones */
+/*  margin: 30px 10px 30px 5px;
+}
+
+.btn-form { /* Boton <enviar> del formulario */
+/*  width: 75%;
+  padding: 10px 30px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  background: linear-gradient( to right,rgba(63, 81, 181, 0.7), rgba(0, 188, 212, 0.7));
+  border: 0px;
+  outline: none;
+  border-radius: 30px;
+  font-weight: bolder;
+}
+
+.container-logo-footer { /* Contenedor logo principal del formulario */
+/*  background: linear-gradient(270deg, #b3dae1, transparent);
+  width: 210px;
+  height: 440px;
+  margin: 30px 25px;
+  border-radius: 20px;
+}
+
+.img-logo-footer{ /* Imagen logo principal*/
+/*  width: 180px;
+  margin: 111px 0;
+  filter: drop-shadow(1px 0px 15px #020202);
+}*/
+
+
+/*///////// Lista de Contactos footer ////////////*/
+
+.list-footer { /* Contenedor lista contactos */
+  /* display: inline-block; /*Permite agregar margin, padding */
+  font-size: 17px;
+  margin: 0 30px;
+  font-family: fantasy;
+  /* vertical-align: top; Alinea en varias formas la verticalidad */
+  /* text-align: center; Alinear texto al centro*/
+  border-right: 1px solid #ffff;
+}
+
+.list-footer ul{ /* Lista de contactos */
+  list-style: none;
+  margin: 1px 70px;
+}
+
+.list-content { /* contenido lista de contactos */
+  padding-top: 25px;
+  padding-bottom: 0px;
+}
+
+.list-content-city { /* Contenido lista City */
+  padding-left: 32px;
+}
+
+li .list-info { /* Contenido iconos y lista */
+  padding: 8px;
+}
+
+.material-icons { /* iconos contactos footer */
+  vertical-align: bottom;
+}
+
+/* //////////// Google Maps footer /////////////////*/
+
+.location {
+  margin-top: 60px;
+}
+
+.maps {
+  width: 340px;
+  height: 170px;
+  /*border: 2px solid black;*/
+  border-top-right-radius: 40px;
+  border-bottom-left-radius: 40px;
+  /* box-shadow: 0px 1px 1px 2px rgb(7, 8, 8); /* Efectos de sombra */
+}
+
+
+/* ////// Informacion corporativa footer ////////*/
+
+.container-info-footer { /* Contenedor informacion footer */
+  font-size: 17px;
+  font-family: fantasy;
+  margin: 0px 5px;
+  display: flex;
+  height: 190px;
+  width: 100%;
+  column-gap: 10px;
+}
+
+.container-info-footer ul{ /* Informacion footer*/
+  list-style: none;
+}
+
+.politics,
+.services,
+.about-us {
+  padding: 0px 36px;
+  border-right: 1px solid #ffffff;
+}
+
+.menu-item-footer { /* items de informacion footer */
+  padding: 8px 0px;
+}
+
+.politics-footer,
+.services-footer,
+.about_us-footer{
+  margin-bottom: 20px;
+  color:#ffffff;
+  font-size: 20px;
+  border-bottom: 3px solid;
+  inline-size: fit-content;
+}
+
+.social-red { /* Contenedor red social */
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  margin-block-start: auto;
+  padding: 0px 125px;
+  margin-block-start: -64px;
+}
+
+.social-red ul { /* lista red social */
+  display: flex;
+  list-style: none;
+}
+
+.social-red span { /* texto de red social */
+  font-size: 20px;
+  font-family: fantasy;
+  padding: 15px;
+}
+
+.img-socialred { /* imagen red social */
+  width: 40px;
+  margin: 10px 6px;
+}
+
+.fb:hover{ /* Red Social Color */
+  filter: drop-shadow(1px 0px 15px #0A66C2);
+}
+.ins:hover{ /* Red Social Color */
+  filter: drop-shadow(1px 0px 15px #D02B6F);
+}
+.wsp:hover{ /* Red Social Color */
+  filter: drop-shadow(1px 0px 15px #05a540);
+}
+.yt:hover{ /* Red Social Color */
+  filter: drop-shadow(1px 0px 15px #c71616);
+}
+.link:hover{ /* Red Social Color */
+  filter: drop-shadow(1px 0px 15px #0A66C2);
+}
+
+.container-copyright { /* contenedor Copyright footer */
+  height: 70px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding: 25px ;
+  background: #23A1B5;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: baseline; 
+}
+
+.content-copyright_1 { /* Copyright texto 1 */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 14px;
+}
+
+.content-copyright_2 { /* Copyright texto 2 */
+  font-size: 8px;
+  font-family: cursive;
+}

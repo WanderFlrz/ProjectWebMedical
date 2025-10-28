@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="Stylesheet" href="styleForm.css">
+  <title>Formulario</title>
+</head>
+<body>
+  <div class="text-p">
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, quas? Reprehenderit, odit rerum vero</p><span> dolorem dolores, reiciendis odio harum veritatis deserunt dolor ullam aperiam! Hic quas dolore porro consequatur qui!</span>
+</div>  
+
+  </p>
+  <div class="form-container">
+    <form>
+      <h3 style="text-align: center;">Encuenta de satisfacción</h3>
+        <input type="text" name="name" class="form-control" placeholder="Ingrese su nombre" required>
+        <input type="text" name="last_name" class="form-control" placeholder="Ingrese su apellido" required>
+        <input type="text" name="age" class="form-control" placeholder="Ingrese su edad" value="1" required minlength="1" maxlength="2">
+        <input type="text" name="contact" class="form-control" placeholder="Numero de contacto" required minlength="1" maxlength="10">
+        <input type="email" name="email" class="form-control" placeholder="Cuenta de correo" required>
+        
+      <div>
+        <label style="text-align: left;">Nivel de satisfacción :</label>
+        <select name="Ocupacion">
+          <option>Excelente</option>
+          <option>Bueno</option>
+          <option>Regular</option>
+          <option>Deficiente</option>
+          <option>Malo</option>
+        </select>
+        <div>
+            <label style="text-align: left;">Fecha de registro del formulario : </label>
+            <input type="date" name="birth" class="form-control" required>
+        </div>
+      </div>
+      <input type="submit" name="" class="form-btn">
+      <div class="container-return">
+      <a href="index2.html">
+      <button type="button" class="btn-return">Retornar</button>
+      </a> 
+    </div>
+    </form>  
+  </div>  
+  
+  
+</body>
+</html>

@@ -1,0 +1,554 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* CONTAINER BODY 
+  body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* //////////////////////////////////////   CONTAINER HEADER   ////////////////////////////////////////// */
+.container-header {
+  list-style: none;
+  width: 100%;
+  height: 175px;
+  background:/*#46C0DF*/black;
+}
+
+.container-content-header{
+  height: 100%;
+  display: flex; /* Alinea y encaja horizontalmente los elementos del contenedor*/ 
+  column-gap: 140px; /* Espacio automatico entre el contenido del flex */
+  align-items: center; /* Pocisiona en el centro del contenedor los elementos */
+  flex-direction: row-reverse; /* Revierte la posicion de los elementos del contenedor */
+  justify-content: space-evenly; /* Espacio automatico entre los elementos del contenedor */
+  flex-wrap: wrap; /* Pocisiona en el centro del contenedor los elementos */
+}
+
+header .img-header-logo {
+  display: flex;
+  width: 160px;
+  margin: 10px;
+  filter: drop-shadow(0px 6px 6px #020202); /* Sombrea una imagen */
+}
+
+header .img-header-star {
+  display: flex;
+  width: 160px;
+  margin: 10px;
+  filter: drop-shadow(0px 3px 5px #ffffff); /* Sombrea una imagen */
+}
+
+.text-header{
+  color: white;
+  font-size: 50px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+
+/* //////////////////////////////////////   CONTAINER NAV   ////////////////////////////////////////// */
+.container-nav {
+/*background: #11A6DE;*/
+  width: 100%;
+  padding: 1px;
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}
+
+nav .list-container-nav {
+  list-style: none;
+  font-size: 20px;
+  font-family: fantasy;
+  margin: 0px;
+  display: flex; /* Se ajusta al espacio del container */
+  justify-content: center; /* Ajusta el responsive del (display: flex) */
+}
+
+nav .list-content-nav{
+  margin: 5px;
+  padding: 0px;
+  display: flex; /* Alinea y encaja horizontalmente la lista en el contenedor*/
+  column-gap: 100px; /* Espacio automatico entre el contenido del flex */
+}
+
+ul .list-nav {
+  cursor: pointer;
+  border: 4px solid transparent; /*El borde transparente permite que al sobrear con el cursor no se altere la margen*/
+}
+
+
+.list-nav::before,
+.list-nav::after{ /* Agrega el caracter antes y despues la clase */
+  content: " | ";
+}
+
+.list-nav:hover { /* Sombrea el entorno al colocar el cursor */
+  background: #31cef5;
+  border: 4px solid #31cef5;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.list-nav:active { /* Sombrea el entorno y cambia el color de letra al dar click */
+  background: #161515;
+  border: 4px solid #161515;
+  border-radius: 5px;
+}
+
+
+/* //////////////////////////////////////   CONTAINER MAIN   ////////////////////////////////////////// */
+.container-main {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+
+/* //////////////////////////////////////   CONTAINER SECTION   ////////////////////////////////////////// */
+
+/* /////////// Section Slider Automatic /////////// */
+
+#container-section-slider {
+  height: 400px; /* Largo del contenedor principal */
+  border-bottom: 2px solid #000000;
+  border-top: 2px solid #000000; 
+  display: flex; /* Pocisiona la imagen al contenedor */
+  overflow: hidden; /* Oculta lo que no este dentro en el contenedor */
+  box-shadow: 0px 1px 30px 20px rgb(4 6 15 / 91%) inset; /* Sombra por dentro de las imagenes */
+}
+
+.container-content-slider {
+  display: flex; /* Posiciona la imagen al contenedor */
+  object-fit: cover; /* Posiciona la imagen al contenedor */
+  opacity: .8;
+}
+
+.list-img-slider {
+  display: -webkit-box; /* Posiciona la imagen al contenedor */
+  width: 100%; /* Ancho dei imagen con el efecto */
+  object-fit: cover; /* Pocisiona la imagen respecto al contenedor padre*/
+  animation: slider 40s infinite alternate ease-in-out;
+}
+
+.container-content-slider img {
+  width: 100%; /* Ancho dei imagen */
+  display: flex; /* Posiciona la imagen al contenedor */
+}
+
+@keyframes slider {
+  0%  {margin-left: 0;}
+  20% {margin-left: 0;}
+
+  25% {margin-left: -100%;}
+  45% {margin-left: -100%;}
+
+  50% {margin-left: -200%;}
+  70% {margin-left: -200%;}
+
+  75%  {margin-left: -300%;}
+  100% {margin-left: -300%;}
+}
+
+.container-icons-slider {
+  color: #020202;
+  display: flex; /* Posiciona los elemento al espacio del contenedor */ 
+  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  column-gap: 50px; 
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}
+
+.icons-slider {
+  display: flex; /* Posiciona los elemento al espacio del contenedor */ 
+  height: 8px;
+  width: 25px;
+  background: black ;
+  opacity: .8;
+  border-radius: 0;
+}
+
+.icons-slider:hover {
+  opacity: .9;
+  background: #ffffff;
+}
+ .icons-slider:active{
+  background: white;
+ }
+
+
+/* /////////// Section Slider Manual /////////// */
+
+/*#container-section-slider {
+  border: 5px solid black;
+  height: 400px; /* Se recorta el contenedor a 200px para que sea de referencia el primer contenedor */
+/* overflow: hidden; /* Oculta los items que no esten dentro del contenedor */
+/*  position: relative; 
+} */
+
+/*.container-content-slider-1,
+.container-content-slider-2,
+.container-content-slider-3 {
+/*  border: 1px solid black;*/
+/*  height: 100%;
+    position: relative; /* Se posiciona respecto asi mismo */
+/*  box-shadow: 0px 1px 30px 20px rgb(4 6 15 / 91%) inset; }/* Sombra por dentro de las imagenes */
+
+/*.section-slider-1
+.section-slider-2
+.section-slider-3 { /* contenedor por debajo */
+/*  height: 100px; 
+}*/
+
+/*.arrows-slider{
+  height: 100%;
+  width: 100%;
+  position: absolute; /* Posiciona respecto al conteneder cercano .section-content-slider*/
+/*  top: 0; /* Ubicacion arriba */
+/*  display: flex; /* Ubicar los <i> en los costados */
+/*  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}*/
+
+/*i {
+  color: #020202
+}*/
+
+/*.container-points-slider {
+  color: #020202;
+  display: flex; /* Posiciona los elemento al espacio del contenedor */
+/*  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  column-gap: 50px; 
+  background: linear-gradient(45deg, #11A6DE 0, #11A6DE 4%, rgba(210,220,224,1) 97%, rgba(210,220,224,1) 100%);
+}*/
+
+/*.point-slider {
+  display: flex; /* Posiciona los elemento al espacio del contenedor */
+/*  height: 15px;
+}*/
+
+/* ///////////// Section Corporate ////////////// */
+.container-section-corporate {
+  width: 100%;
+  padding: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background-image: url('./images/Fondox600.jpg'); /* Imagen de fondo section */
+  background-repeat: no-repeat; /* No se repite el imagen de fondo */
+  background-size: cover; /* Se ajusta al tamaño del contenedor */
+  background-attachment: scroll;
+}
+
+
+.container-content-section {
+  display: flex; /* Posiciona al contenedor */
+  column-gap: 50px;
+}
+
+.container-content-section .container-figure-1,
+.container-content-section .container-figure-2,
+.container-content-section .container-figure-3 {
+  position: relative; /* Se ajusta al contenedor */
+  height: 250px;
+  overflow: hidden; /* Recorta el contenido no muestra barras de posicion */
+  border-radius: 6px; 
+  box-shadow: 0px 15px 25px #00000080;
+  cursor: pointer;
+  display: flex;  /*Ajusta el contenido del contenedor */
+  justify-content: center;
+}
+
+
+.container-content-section figure img  {
+  width: 100%;
+  height: 100%;
+  transition: all 500ms ease-out; /* tiempo del efecto en la imagen */
+}
+
+.container-content-section figure .text-service-section-1,
+.container-content-section figure .text-service-section-2,
+.container-content-section figure .text-service-section-3 {
+  position: absolute; /* Pocisiona el texto completo dentro del contendor mas cercano*/
+  top: 0; /* Posiciona el texto en la parte superior del contendor cercano*/
+  width: 100%;
+  height: 100%;
+  background: rgba(11,103,123,0.3); /* Color y transparencia del efecto en imagen*/
+  transition: all 500ms ease-out; /* tiempo del efecto en aparecer el texto */
+  opacity: 0; /* total transparencia del texto despues del efecto transition - deshabilitar para mostrar el contenido */
+  visibility: hidden; /* visibilidad oculta - deshabilitar para mostrar el contenido */
+  text-align: center;
+
+}
+
+.container-content-section figure:hover > .text-service-section-1,
+.container-content-section figure:hover > .text-service-section-2,
+.container-content-section figure:hover > .text-service-section-3 { /* Al colocar el cursor en la imagen se muestra el texto */
+ opacity: 1; /* Poca transparencia en el texto despues del efecto*/
+ visibility: visible; /* visibilidad visible */
+}
+
+.container-content-section figure:hover > .text-service-section-1 .text-service-h1-1,
+.container-content-section figure:hover > .text-service-section-2 .text-service-h1-2,
+.container-content-section figure:hover > .text-service-section-3 .text-service-h1-3 {
+  margin-top: 40px; /* margen de la imagen para el efecto hover del contenido*/
+  margin-bottom: 20px; /* margen de la imagen para el efecto hover del contenido*/
+}
+
+.container-content-section figure:hover > .img-service-section-1,
+.container-content-section figure:hover > .img-service-section-2,
+.container-content-section figure:hover > .img-service-section-3 {
+  transform: scale(1.5); /* Escala la imagen al colocar el cursor */
+}
+
+.container-content-section figure .text-service-section-1 .text-service-h1-1,
+.container-content-section figure .text-service-section-2 .text-service-h1-2, 
+.container-content-section figure .text-service-section-3 .text-service-h1-3 {
+  color: #ffff;
+  margin-bottom: 55px; /* margen del texto h1 para empujar el texto parrafo y dar movimiento */
+  transition: all 500ms ease-out; /* tiempo del efecto en aparecer el texto */
+  margin-top: 25px; /* margen del texto h1 para empujar parrafo y dar movimiento*/
+}
+
+.container-content-section figure .text-service-section-1 .text-service-p-1,
+.container-content-section figure .text-service-section-2 .text-service-p-2,
+.container-content-section figure .text-service-section-3 .text-service-p-3 {
+  color: #ffff;
+  font-size: 17px;
+  width: 100%;
+  line-height: 1.3; /* espacio interlineado entre el texto*/
+  max-width: 290px; /* Maximo ancho establecido 290px */
+  margin: auto; /* margen automatica para maximo ancho establecido */
+  text-align: justify; /* alinea el texto p al contenedor */
+}
+
+.text-corporative,
+.text-vision,
+.text-mision{
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  position: absolute; /* Posiciona automaticamente el contenido en el contender */
+  padding: 46px;
+  font-size: 30px;
+  display: grid; /* Coloca el contenido en forma vertical en columna */
+  justify-items: center;
+  grid-row-gap: 20px; /* Espacio entre el contenido de la fila*/
+}
+
+.img-corporative,
+.img-vision,
+.img-mision {
+  width: 75px; 
+}
+
+
+
+/* //////////////////////////////////////   CONTAINER FOOTER   ////////////////////////////////////////// */
+
+/* CONTAINER FOOTER */
+.container-footer {
+  display: flex;
+  width: 100%;
+  background-image:linear-gradient(341.565051177078deg, rgba(54,64,68,1) 0, rgba(54,64,68,1) 3%, #11A6DE 33%, rgba(17,166,222,1) 59%, rgba(54,64,68,1) 100%);
+  list-style: none;
+  justify-content: space-evenly;
+/*position: fixed; /*posicion siempre fija, aunque se desplace la pagina*/
+/*bottom: 0; /*Abajo: 0px*/
+}
+
+/* CONTAINER ITEM CONTACTS FOOTER (GRID) */
+.content-footer {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+}
+
+/* CONTAINER lIST CONTACTS FOOTER */
+.list-footer {  
+/* display: inline-block; /*Permite agregar margin, padding */
+  font-size: 17px;
+  margin: 0 30px;
+  font-family: fantasy;
+/* vertical-align: top; Alinea en varias formas la verticalidad */
+/* text-align: center; Alinear texto al centro*/
+  border-right: 1px solid #ffff;
+}
+
+.list-footer ul{
+  list-style: none;
+  margin: 1px 70px;
+}
+
+
+/* LIST CONTACTS */
+.list-content {
+  padding-top: 25px;
+  padding-bottom: 0px;
+}
+
+/* SPACE LEFT CONTENT CITY */
+.list-content-city {
+  padding-left: 32px;
+}
+
+/* SPACE ICONS AND LIST */
+li .list-info {
+  padding: 8px;
+}
+
+/* ICONS FOOTER */
+.material-icons {
+  vertical-align: bottom;
+}
+
+/* HIPERLINK DESIGN */
+a { /* Color de texto blanco - eliminar decoracion de texto*/
+  text-decoration: none;
+  cursor: pointer;
+  color: #020202;
+}
+a:hover {
+  color: beige;
+}
+
+
+/* GOOGLE MAPS */
+.location {
+  margin: 25px 0;
+}
+
+.maps {
+  width: 340px;
+  height: 170px;
+  border: 2px solid black;
+/* box-shadow: 0px 1px 1px 2px rgb(7, 8, 8); /* Efectos de sombra */
+}
+
+footer div .contact {
+  display: grid;
+  grid-template-columns: auto;
+  align-content: stretch;
+  grid-row-start: span 1;
+}
+
+
+/* FORM FOOTER */
+.container-form-imglogo {
+  display: flex;
+  margin: 0 17px;
+  align-items: center;
+}
+
+.container-form-footer {
+  width: 300px;
+  height: 440px;
+  background: linear-gradient(90deg, black, transparent);
+  border-radius: 10px;
+  color:#ffffff;
+  margin: 0px;
+}
+
+.content-form {
+  height: 382px;
+  position: relative;
+  padding: 30px;
+  margin: 5% auto;
+}
+
+.input-form {
+  top: 10px;
+  position: absolute;
+  width: 280px;
+}
+
+.input-item {
+  width: 100%;
+  padding: 10px;
+  margin: 5px;
+  border-right: 0;
+  border-left: 0;
+  border-top: 0;
+  border-bottom: 2px solid #e8f3f1;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+
+}
+
+.btn-form {
+  width: 85%;
+  padding: 10px 30px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  background: linear-gradient( to right,rgba(63, 81, 181, 0.7), rgba(0, 188, 212, 0.7));
+  border: 0px;
+  outline: none;
+  border-radius: 30px;
+}
+
+.checkbox {
+  margin: 30px 10px 30px 0;
+
+}
+
+.conditions {
+  color:#757575;
+  font-size: 12px;
+  bottom: 64px;
+  position: absolute;
+}
+
+
+
+/* IMG FOOTER FORM*/ 
+.container-logo-footer {
+  background: linear-gradient(270deg, black, transparent);
+  width: 193px;
+  height: 440px;
+  margin: 30px 25px;
+}
+
+.img-logo-footer{
+  width: 180px;
+  position: relative;
+  margin: 111px 0;
+  filter: drop-shadow(1px 0px 15px #020202);
+}
+
+.social-red {
+  font-size: 25px;
+  font-family: fantasy;
+}
+
+/* COPYRIGHT FOOTER */
+.container-copyright {
+  height: 70px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding: 25px ;
+  background: #23A1B5;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: baseline; 
+}
+
+.content-copyright_1 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 14px;
+}
+
+.content-copyright_2 {
+  font-size: 8px;
+  font-family: cursive;
+}
